@@ -1,3 +1,5 @@
+<p align="center"><img src="https://raw.githubusercontent.com/Technophiles-Conglomerate-Africa/TechnophilesGroup/main/src/assets/ventures/sherise-logo.png" alt="SheRise logo" width="240"></p>
+
 # SheRise
 
 **Income, credit, learning and cover built for women who run micro businesses.**
@@ -66,3 +68,4 @@ SheRise is one of the businesses of [Technophiles Conglomerate Africa](https://g
 * Enquiries: contact@technophilesafrica.com
 * Founder: Perminus Nyangena, perminus@technophilesafrica.com
 * Phone and WhatsApp: +254 722 714 516
+<p align="center"><a href="https://technophilesafrica.com"><img src="https://raw.githubusercontent.com/Technophiles-Conglomerate-Africa/TechnophilesGroup/main/src/assets/technophiles_official_logo.png" alt="Technophiles Conglomerate Africa logo" width="260"></a></p>
